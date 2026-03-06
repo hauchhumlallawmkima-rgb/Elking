@@ -1,0 +1,18 @@
+.hero {
+    height: 100vh;
+    background-image: url('path/to/your/image.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.scroll-snap {
+    scroll-snap-type: y mandatory;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+.navbar {
+    display: none;
+}
